@@ -262,7 +262,7 @@ hdc install entry-signed.hap
 
 ## 版本记录
 
-见 [Releases](../../releases)。
+见 [Releases](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook/releases)。
 
 发版约定：
 
@@ -289,14 +289,14 @@ hdc install entry-signed.hap
 - 「Audiobookshelf」名称与标识归其权利人所有，本项目仅作兼容性说明使用。
 - 本仓库不含任何音频内容。
 - 若你是相关权利方，认为某张图片或某段文字侵犯了你的权利，请通过
-  [Issue](../../issues) 或 [weiyuanhoo@163.com](mailto:weiyuanhoo@163.com) 联系。
+  [Issue](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook/issues) 或 [weiyuanhoo@163.com](mailto:weiyuanhoo@163.com) 联系。
   **收到通知后会尽快删除或替换相关内容**，无需走其他流程。
 
 ---
 
 ## 反馈
 
-有问题请开 [Issue](../../issues)，或发邮件到 [weiyuanhoo@163.com](mailto:weiyuanhoo@163.com)。
+有问题请开 [Issue](https://github.com/Gentleman-Yuan/Tangyuan-Audiobook/issues)，或发邮件到 [weiyuanhoo@163.com](mailto:weiyuanhoo@163.com)。
 提问题时请说明：
 
 - 手机型号与系统版本（设置 → 关于手机）
